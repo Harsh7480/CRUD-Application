@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud_app</title>
+    <link rel="stylesheet" href="Crud.css">
+</head>
+<body onload="readAll()">
+    <div class="container">
+        <div class="form_container">
+            <!-- CREATE FORM -->
+            <form class="create_form">
+                <input type="text" class="name" placeholder="Enter Name" required>
+                <input type="email" class="email" placeholder="Enter Email" required>
+                <input type="number" class="number" placeholder="Enter Your Number" required>
+                <input type="text" class="address" placeholder="Your Address" required>
+                <button type="button" onclick="add()">Create</button>
+            </form>
+
+            <!-- UPDATE FORM -->
+            <form class="update_form">
+                <input type="hidden" class="update_id">
+                <input type="text" class="update_name" placeholder="Enter Name">
+                <input type="email" class="update_email" placeholder="Enter Email">
+                <input type="number" class="update_number" placeholder="Enter Your Number">
+                <input type="text" class="update_address" placeholder="Your Address">
+                <button type="button" onclick="update()">Update</button>
+            </form>
+
+            <div class="add_div">
+                <button onclick="create()">Add+</button>
+            </div>
+
+            <!-- TABLE -->
+            <table>
+                <thead>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Mobile Number</th>
+                    <th>Address</th>
+                    <th>Action</th>
+                </thead>
+                <tbody class="data_table"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="./Crud.js"></script>
+</body>
+</html>
